@@ -1,0 +1,773 @@
+{
+    "manifest_version": "1.0.0",
+    "reference_observing_date": "2024-02-10",
+    "reference_dataset_files": 84,
+    "membership_method": "Exact source-file SHA256",
+    "configuration_02_files": 41,
+    "configuration_03_files": 43,
+    "software_version": "0.2.0",
+    "specification_SHA256": "fd26d0c3a53d08225418d36a5dc63b927e0cca624521f1ef709dff99767353c3",
+    "contract_SHA256": "354e47e22128661c0b27178ca42a1bc31aebaf02f819f55a69da52d2ed6bde41",
+    "module_SHA256": "9d8a24f47c1eb37b9a0b889963ecf0b0cbc7601340d553fc64239abd17aed51f",
+    "empirical_reference_source_SHA256": "cb9f13a3797928f4afd54b1850c51d7d88d6a5ce635482572aa298aa8de3f38d",
+    "archive_wide_applicability_verified": false,
+    "absolute_calibration_available": false,
+    "sources": [
+        {
+            "filename": "INDIA-UDAIPUR_20240210_020000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "b790425db772b866a5a1e4e6dde3fe9f2cbeab465e8187a99350db9c4c330ddb",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_021500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "eb8fef3cfbf92031a8d96714b19ea2b02044973fe0ae389f28f687f99f9d4138",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_023000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "f2ec5ec80ac1363bf67d01df30cbba158a2f695c4856e72fff97371e4cad0057",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_024500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "e47813df283c9111d0b72b3ffaadc22c4cdd9efcc09cae8a240ee968e5e7f411",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_030000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "984d309e7a8c3967a8f05ad1245d289663db9be5ab75b6e6e3590024374e365b",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_031500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "d6a0aece18934a26ed1ac548cddfb0ca627ec91a06dafc2e7d68775e1e0abd4b",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_033000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "2b8835b1d5de60c2ff990e34af7c7f191e2d9dad36822ec680a5d26668aadd33",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_034500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "0ae3b7dbdc0ffad036874ecb9d00b0820a6320fcee39333cde4890c13e77658a",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_040000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "d4db5cc56c34e8ef6969162c4619c78cc822858afb097676e5ea4e034677df4c",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_041500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "08e657cbfaaf9b08da5153ab0da346add2baec076bbf29bc4130216e07a830c5",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_043000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "be1f2148d73014a60b0279bce83609f3b9a4e44a148aaee91b4e51676b65a7ca",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_044500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "67a8e6dc3f336bbbd9f518fc9c144b7a2ad256d9160083383c0ea80ea169ced1",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_050000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "f09b8b53864ef50e45d8a9fed16dfdf466ccbad6b18b6c1fcf3c6fd2ccd46713",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_051500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "b79c22fd712a5652199f3ac439e12c95967bdb7f983b26b7fd96c7eeeca8636d",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_053000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "d2b043e60135abb028778dd9bcf264ec986d2eebf5e30cce472a372b259ddd7d",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_054500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "0c9f456614051dbbc70b468b9596bbe1a25b206ab82bfb11b9757aadbe45f5d4",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_060000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "b36f67d9bc2474203f0524678db70867dbcfbfaff96e1afa836bd02c2451d285",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_061500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "c38690f1a2e6bcda141ec7e3786bcf731f1614a64095564e3e13c7dc6901aab9",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_063000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "c1bd5164dc0d3fba15910168abe16b0142527e16b788de781c5d7949888c7cad",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_064500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "f608363c31ba4b8ac12ef484fd31d5a81b212771257c9563a26ca5650490c170",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_070000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "603094f5802dce95458e1c958a3d265d6d819feada1875c97e77d5eaa5c28355",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_071500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "d9cbd03e0890e80cb282e839ce38c94016df98104bfb5e2284e474fd0796e90d",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_073000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "23ae1f38975bdb094b9229bcc824fb117f0a2a214a0886952e6164aa2dc69820",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_074500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "dbff2f5d0fe243ceede4c2647208937182abe7e885ad674f269ae028caebfe42",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_080000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "cdcaf0498c08a3ab85647cd8967179120f3b4583846e2dff2b7d2db16775fed4",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_081500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "5b7514fe9c51aa94cd3339bc5614720327609dfaf419b80423cbdd14897d963b",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_083000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "cceb6df0ae081810fc6d0e25ea3629c542903e8b1036ea1054b5f5b38c167bfd",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_084500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "3283e9ae066a9be6b77b0e282d7e695637ce9bfd036a3f1d06ceaf851e4ef194",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_090000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "e1d73dcdc3fc1bc0aff3492971a08e385e8808a11fb9b96f2f01f6e19ea7eb4d",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_091500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "dc66b70390ba002c521da578e1fd78df1fbe1056d48e48df2393a90719a42572",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_093000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "7d183fbfdcae1ba7062b5f5bbb1910cf59e1048a6ecd811ccef378015dac2a9b",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_094500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "a23f863411719315ca456617aebe49e61353374129882424b752a2ff647d88ee",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_100000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "7462828d1939ac375de47f7480523f607560f528a5633c20c88876457ca25856",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_101500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "4932e56acf16b6df644a5f0b1c107367e00d0a3be2a460a754fab424542e28c4",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_103000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "32b0637abe4fd81ef0bf3b846005200f2e1b90626837d1408006082e37bdb838",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_104500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "c4916064b562e827fab61ae7db34104cc8d2d5055b14a5050fe7f2fa7dd7c649",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_110000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "b644245867b4eff1188121cf2a658fb39d17b6a6974e60fc1997b4ad1484f522",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_111500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "ca178f489c815fd76f18be00e92f59ad763ec0219794424b11f87b3304c8656e",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_113000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "a15dbc6aa84612515027501e6b2a560eee5be67a09e9378f463163d628088fda",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_114500_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "f3d73c83469bdd66673c8b02a232ccbe8cb8af0bbc4d866251080438b42b4b4f",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_120000_02.fit.gz",
+            "configuration_suffix": "02",
+            "profile_id": "USO_02_VALIDATED_GRID_01",
+            "native_FITS_sha256": "74cc14a5c38b7f6b58505f9a7a6bec999bc2746866871742d6eb815172b9ad46",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_020000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "60b0dea0c897c6ec8b7d522eeb5598bfeb06bcefb745e1659a7900ee2db307a0",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_021500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "8da9c2a56c406563fdbf06aa65491dc1cdfed9230fec688b23f002b07081c08d",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_023000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "8851635ff59e81af75e6933eefbe26d0732eca8b7b6757636eb668604118c76f",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_024500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "5fc17bf81777aee5a6e76e65887db555379bdcf40832154880fcc1dd55e7186a",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_030000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "3f1bc489597ec78c5043e68fa4b9cc4b7dbf121611b68b475bb59dfd9bf5cb71",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_031500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "ffcb757c26077d5b1fd054dd70251df1b1312ef3aede345d506e1a864a37470b",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_033000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "bd20e0dc153512df20faed349a84e08c8e8fa361dcf7d57d4460e74238708796",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_034500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "e24ccec2ef03742aa3474e7087918dd82355440eb2dcd6def1fc3ceab2255d98",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_040000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "048f782d27f46c1e427db1340363aebc255e98f7beea09c7a9413ca22affc256",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_041500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "3573d7e124ed1cd40f748f9a6b5f49ed778065a3ac7f2b685f0f62cd1e67d5b3",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_043000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "d5deed3cd2184580f3385ecb6a0c4d7962456368d39388c0596f3b857ead466b",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_044501_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "1d534ce901f060d3153027dbd0122680f1ca20d30588a1cb64878b32794f68d7",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_050000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "0d95c1e53f62f82b1129e6980e3ca01d4d32cf152ae4b16f53771b27d594ddb0",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_051500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "c1aac5bd7aa51d6719664fd67bc0c548733ccc20440eafff12afee7c5ee9dc9a",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_053000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "24c35fc6f9a8f4bc257b1246c2d765920cd6780eb4ce7b86ccedfa2cb2605c37",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_054500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "3e5f6c51b3e1f7913e420b26ae55f509c6b172285eb72698823030e76d53d288",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_060000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "0a2799603a37bd6a1af304ebe1acf3891b6e45538eb70377eced5ca40c68a51b",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_061501_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "7e34b5f1ea0ba2d56989190dfa461f84f16066a001eb7a3f0c9219e8ddb761c9",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_063001_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "e82a549922d2b993f3d2052048ab172cad56597278e26ca35abe2679a496fac8",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_064501_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "40470f9352a587d4d4a41396131775c538e1a5f61b991c312a6fb1b0ae1fe478",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_070000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "2ac1a31e4239c70be1648752d131a6782cd1cee03bdc1348a9cbea4d22fe59cf",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_071500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "864de01339aa721d72ac43690c99f5d3f0eb7b8fa35736a15c5b1f69debaf3b7",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_073000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "f234d0d17741558e355f3da269788de0f77394ea4332e608af7d5ea5e2f62530",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_074500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "2a00ad623dabcac8e531e483df09abbf1b7c3ba95ebdbbeba5dd34b5931abe82",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_080000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "d0a87aa02c9a44d1954dca80b551b3fc76320059e3449126368f066001d84904",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_081500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "f4c8ac28646cd13128b215fd9cc1980161aa0ae16680d12ea96aecfbc9dd80e0",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_083000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "901e9d4858366b60b2e7bdfe7a99029484bdc7903777d20f0257d5d3fa088ddb",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_084500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "a2687b2944b1849b7483c8af14da3ceefcafc23498b3e4259cfb181e4d644653",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_090000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "3c2d73c238a3454b05ca692fcd650de3df8f1a6773cc5184549014476e747eb5",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_091500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "fc84e020b288f7cf9c62ab2eb86f55e825a27327db56c01519f74d9aaf7cdafe",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_093000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "44bba419b2a85b50546ba5e0ecfdc575ea81f2bce5785218208ad01678f17110",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_094500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "9dd396e658d0e1ad1a3426defff47ffb8e8dea0139a82e1369f7a5e76b68463e",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_100000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "d695315635cbc4458091603789ce34feec54cbe266b9cd6337a508429bc697d0",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_101500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "7d002c8c6f776bd53641bef10b4979787f48b4409eb138b112330d90d66feb7d",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_103001_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "b28ee0355beb94aaf14be12f34d04597764b98edb26ac24c28957021870d081d",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_104501_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "f4d3b9b81a11ea2ecb426dd8da040597a4ff94a39cd2346a49d12c8886e159c7",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_110000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "79bf79581bccc3660d596fbb8c6d2d97228b1cf699ec0b51e95854dc94ea6d3c",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_111501_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "bafe4fdd6dcc6fd64d85dffb2b5857be5dd73d548c5c47b38fa6be8cb627376e",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_113001_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "b06beea0b88c159c80c639dff4e24261686f56f1f5a0154f78f81f4d9f2c9c02",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_114500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "8db3d19b9d5a93f54ad45cfdfa9e519ec2321b257b7416a58734c080aeb132d5",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_120001_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "44e0453d0b39a0403a19a62b62ec6ab561cbd4da849009388b6c1ae1e1dd90b7",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_121500_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "957c6762f288a4d18725862c7c05609fea4bb2518f002e1fbb6af5c24de09d90",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        },
+        {
+            "filename": "INDIA-UDAIPUR_20240210_123000_03.fit.gz",
+            "configuration_suffix": "03",
+            "profile_id": "USO_03_VALIDATED_GRID_01",
+            "native_FITS_sha256": "5e6ca39baa038f61880caa189ee623c44a706a63faa5fbcb5423f635500d877e",
+            "reference_observing_date": "2024-02-10",
+            "reference_dataset_member": true,
+            "absolute_calibration_available": false
+        }
+    ]
+}

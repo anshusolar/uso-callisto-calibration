@@ -1,0 +1,13 @@
+test,returncode,expected_returncode,expected_diagnostic,diagnostic_match,passed
+Unregistered source without provisional permission,1,1,outside the validated reference dataset,True,True
+Unsupported frequency grid,1,1,no unique validated instrument/configuration/grid match,True,True
+Unsupported configuration suffix,1,1,no unique validated instrument/configuration/grid match,True,True
+Unsupported instrument,1,1,no unique validated instrument/configuration/grid match,True,True
+Malformed FITS,1,1,empty or corrupt fits file,True,True
+Missing FITS,1,1,filenotfounderror,True,True
+Nonmonotonic time,1,1,nonmonotonic native time coordinates,True,True
+Irregular temporal cadence,1,1,irregular internal cadence is not supported,True,True
+Unsupported digital encoding,1,1,unsupported native bitpix,True,True
+Existing output without overwrite permission,1,1,output already exists,True,True
+Mixed valid and invalid batch,1,1,"""failed_files"": 1",True,True
+Absolute calibration request rejected,2,2,unrecognized arguments: --absolute,True,True

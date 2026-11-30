@@ -1,0 +1,17 @@
+limitation_id,subject,qualification,status
+L01,Validation population,84 USO archival observations from 2024-02-10,Validated
+L02,Configuration coverage,Exact qualified frequency grids for configurations 02 and 03,Validated
+L03,Detector conversion,Nominal detector response; not individually measured,Conditional
+L04,Background estimation,File P10 for configuration 02; file P25 for configuration 03,Validated within reference population
+L05,Empirical reference spectrum,Historical per-file median power percentile reference,Empirical normalization only
+L06,Physical instrumental bandpass,Empirical reference is not a measured physical bandpass,Not established
+L07,Absolute solar flux,No validated conversion coefficient to SFU,Unavailable
+L08,Archive-wide applicability,Other compatible observations require provisional authorization,Not established
+L09,Quality flags,Frozen reference-population quality profiles,Not observation-specific
+L10,Configuration 03 caution,All retained channels carry estimator caution,Caution is not exclusion
+L11,Missing temporal samples,Native time coordinates retained without interpolation,Preserved
+L12,Frequency coverage,Unobserved frequency gaps must remain unfilled,Preserved
+L13,Signed excess,Negative background-subtracted values retained,Validated
+L14,Numerical reproducibility,Agreement with historical products and independent reconstruction,Validated
+L15,Physical calibration accuracy,Numerical agreement does not establish physical flux accuracy,Not established
+L16,Independent validation population,Reference observations also contributed to reference estimation,Not an external holdout validation

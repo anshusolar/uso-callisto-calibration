@@ -1,0 +1,36 @@
+validation_metric,passed,status
+All eight upstream stages accepted,True,PASS
+Standalone implementation completed,True,PASS
+Full standalone batch completed,True,PASS
+Independent numerical regression completed,True,PASS
+All 84 observations validated,True,PASS
+All 3024 comparisons validated,True,PASS
+All 36 comparison signatures present per file,True,PASS
+Expected elementwise comparison population,True,PASS
+No failed comparison elements,True,PASS
+All 385 reference channels reconstructed,True,PASS
+All 16171 estimator channels verified,True,PASS
+No estimator channel mismatches,True,PASS
+All scientific products qualified,True,PASS
+Expected configuration population,True,PASS
+Expected retained file-channel population,True,PASS
+Expected native temporal population,True,PASS
+Expected scientific measurement population,True,PASS
+Signed excess population preserved,True,PASS
+All source provenance records valid,True,PASS
+All 17 policy tests passed,True,PASS
+Rejection diagnostics available for review,True,PASS
+All three validation corrections reconciled,True,PASS
+Original 30/35 validation preserved,True,PASS
+Corrected original validation 35/35,True,PASS
+Correction validation 24/24,True,PASS
+No historical tolerance relaxation,True,PASS
+No scientific product modification,True,PASS
+All protected artifacts unchanged,True,PASS
+Scientific limitations documented,True,PASS
+Absolute calibration remains unavailable,True,PASS
+Archive-wide applicability not claimed,True,PASS
+Physical bandpass calibration not claimed,True,PASS
+All diagnostic products saved,True,PASS
+Outstanding release requirements documented,True,PASS
+Software release remains pending,True,PASS

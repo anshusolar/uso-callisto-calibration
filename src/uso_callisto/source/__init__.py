@@ -1,0 +1,1 @@
+"""Accepted standalone calibration implementation."""

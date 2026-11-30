@@ -1,0 +1,293 @@
+{
+    "contract_version": "1.1.0",
+    "specification_filename": "uso_callisto_calibration_v1_1.json",
+    "specification_SHA256": "fd26d0c3a53d08225418d36a5dc63b927e0cca624521f1ef709dff99767353c3",
+    "input_fields": [
+        {
+            "input_field": "native_FITS",
+            "requirement": "Required",
+            "definition": "Original archived FITS observation"
+        },
+        {
+            "input_field": "calibration_specification_JSON",
+            "requirement": "Required",
+            "definition": "Frozen versioned calibration specification"
+        },
+        {
+            "input_field": "configuration_suffix",
+            "requirement": "Required or unambiguously inferred",
+            "definition": "Must agree with the validated frequency profile"
+        },
+        {
+            "input_field": "native_frequency_grid",
+            "requirement": "Required",
+            "definition": "Exact ordered native frequency coordinates"
+        },
+        {
+            "input_field": "native_time_coordinates",
+            "requirement": "Required",
+            "definition": "Finite and strictly increasing coordinates"
+        },
+        {
+            "input_field": "native_digital_measurements",
+            "requirement": "Required",
+            "definition": "Supported native 8-bit digital measurements"
+        },
+        {
+            "input_field": "output_directory",
+            "requirement": "Required",
+            "definition": "Destination for newly generated products"
+        },
+        {
+            "input_field": "absolute_calibration_coefficient",
+            "requirement": "Prohibited in validated mode",
+            "definition": "No qualified coefficient available"
+        }
+    ],
+    "output_fields": [
+        {
+            "output_field": "digital_intensity",
+            "dimensions": "frequency,time",
+            "unit": "count",
+            "definition": "Retained native digital measurements",
+            "mandatory": true
+        },
+        {
+            "output_field": "frequency_MHz",
+            "dimensions": "frequency",
+            "unit": "MHz",
+            "definition": "Retained native frequency coordinates",
+            "mandatory": true
+        },
+        {
+            "output_field": "time",
+            "dimensions": "time",
+            "unit": "s",
+            "definition": "Preserved native time coordinates",
+            "mandatory": true
+        },
+        {
+            "output_field": "original_channel_indices",
+            "dimensions": "frequency",
+            "unit": "index",
+            "definition": "Retained native channel indices",
+            "mandatory": true
+        },
+        {
+            "output_field": "excluded_channel_indices",
+            "dimensions": "excluded_channel",
+            "unit": "index",
+            "definition": "Excluded native channel indices",
+            "mandatory": true
+        },
+        {
+            "output_field": "original_shape",
+            "dimensions": "dimension",
+            "unit": "count",
+            "definition": "Original native observation dimensions",
+            "mandatory": true
+        },
+        {
+            "output_field": "relative_linear_power",
+            "dimensions": "frequency,time",
+            "unit": "1",
+            "definition": "Nominal detector-converted relative power",
+            "mandatory": true
+        },
+        {
+            "output_field": "background_power",
+            "dimensions": "frequency",
+            "unit": "1",
+            "definition": "Adopted per-channel empirical background",
+            "mandatory": true
+        },
+        {
+            "output_field": "excess_relative_power",
+            "dimensions": "frequency,time",
+            "unit": "1",
+            "definition": "Signed background-subtracted relative power",
+            "mandatory": true
+        },
+        {
+            "output_field": "fractional_excess",
+            "dimensions": "frequency,time",
+            "unit": "1",
+            "definition": "Fractional background-relative excess",
+            "mandatory": true
+        },
+        {
+            "output_field": "empirical_normalized_power",
+            "dimensions": "frequency,time",
+            "unit": "1",
+            "definition": "Relative linear power divided by the frozen configuration-specific empirical reference spectrum.",
+            "mandatory": true,
+            "scientific_definition": "Relative linear power divided by the frozen configuration-specific empirical reference spectrum."
+        },
+        {
+            "output_field": "background_contrast_dB",
+            "dimensions": "frequency,time",
+            "unit": "dB",
+            "definition": "Background-relative logarithmic contrast",
+            "mandatory": true
+        },
+        {
+            "output_field": "frequency_segment_id",
+            "dimensions": "frequency",
+            "unit": "category",
+            "definition": "Independent frequency-segment membership",
+            "mandatory": true
+        },
+        {
+            "output_field": "reference_quality",
+            "dimensions": "frequency",
+            "unit": "category",
+            "definition": "Frozen reference-quality classification",
+            "mandatory": true
+        },
+        {
+            "output_field": "reference_caution",
+            "dimensions": "frequency",
+            "unit": "boolean",
+            "definition": "Frozen reference caution",
+            "mandatory": true
+        },
+        {
+            "output_field": "background_estimator_caution",
+            "dimensions": "frequency",
+            "unit": "boolean",
+            "definition": "Background estimator qualification",
+            "mandatory": true
+        },
+        {
+            "output_field": "combined_caution",
+            "dimensions": "frequency",
+            "unit": "boolean",
+            "definition": "Logical union of adopted caution flags",
+            "mandatory": true
+        },
+        {
+            "output_field": "background_estimator",
+            "dimensions": "scalar",
+            "unit": "category",
+            "definition": "Adopted background estimator identity",
+            "mandatory": true
+        },
+        {
+            "output_field": "nominal_db_per_digit",
+            "dimensions": "scalar",
+            "unit": "dB/count",
+            "definition": "Nominal detector slope",
+            "mandatory": true
+        },
+        {
+            "output_field": "reference_digit",
+            "dimensions": "scalar",
+            "unit": "count",
+            "definition": "Detector normalization reference",
+            "mandatory": true
+        },
+        {
+            "output_field": "metadata_json",
+            "dimensions": "scalar",
+            "unit": "JSON",
+            "definition": "Processing parameters, provenance and limitations",
+            "mandatory": true
+        },
+        {
+            "output_field": "background_normalized_power",
+            "dimensions": "frequency,time",
+            "unit": "1",
+            "definition": "Relative linear power divided by the per-file background power.",
+            "mandatory": true,
+            "scientific_definition": "Relative linear power divided by the per-file background power."
+        },
+        {
+            "output_field": "empirical_reference_power",
+            "dimensions": "frequency",
+            "unit": "1",
+            "definition": "Configuration-specific empirical reference power from the 10th percentile across file-level medians.",
+            "mandatory": true,
+            "scientific_definition": "Configuration-specific empirical reference power from the 10th percentile across file-level medians."
+        }
+    ],
+    "unsupported_input_policy": [
+        {
+            "condition": "Unsupported instrument",
+            "action": "Reject",
+            "reason": "Instrument identity outside validated scope"
+        },
+        {
+            "condition": "Unsupported configuration suffix",
+            "action": "Reject",
+            "reason": "No matching configuration profile"
+        },
+        {
+            "condition": "Different native frequency grid",
+            "action": "Reject",
+            "reason": "No nearest-grid substitution"
+        },
+        {
+            "condition": "Different native channel ordering",
+            "action": "Reject",
+            "reason": "Ordered grid identity must be preserved"
+        },
+        {
+            "condition": "Unsupported native data encoding",
+            "action": "Reject",
+            "reason": "Detector conversion not validated"
+        },
+        {
+            "condition": "Missing or malformed coordinate arrays",
+            "action": "Reject",
+            "reason": "Coordinate integrity required"
+        },
+        {
+            "condition": "Nonmonotonic time coordinates",
+            "action": "Reject",
+            "reason": "No silent temporal reordering"
+        },
+        {
+            "condition": "Shortened observation",
+            "action": "Explicit qualification",
+            "reason": "Preserve available samples without padding"
+        },
+        {
+            "condition": "Irregular internal cadence",
+            "action": "Reject in validated mode",
+            "reason": "Separate processing policy required"
+        },
+        {
+            "condition": "Previously unseen observation on supported grid",
+            "action": "Qualified processing",
+            "reason": "Frozen reference flags are not new RFI classifications"
+        },
+        {
+            "condition": "Requested absolute SFU output",
+            "action": "Reject",
+            "reason": "Absolute coefficient unavailable"
+        }
+    ],
+    "absolute_calibration_available": false,
+    "pipeline_implemented": false,
+    "supersedes_contract_version": "1.0.0",
+    "supersedes_contract_SHA256": "615b248ce6884878444cfbecd4000953df2bf4a49edf4791cbe6fdc7a4ca569c",
+    "relative_product_definitions": {
+        "relative_linear_power": "10**(kappa*(D-D_ref)/10)",
+        "background_power": "Configuration-specific per-file percentile of P",
+        "excess_relative_power": "P-B",
+        "fractional_excess": "(P-B)/B",
+        "background_normalized_power": "P/B",
+        "empirical_normalized_power": "P/R_emp",
+        "background_contrast_dB": "10*log10(P/B)"
+    },
+    "numerical_precision_policy": {
+        "calculation_dtype": "float64",
+        "historical_storage_dtype": "float32",
+        "empirical_reference_dtype": "float64",
+        "standard_relative_tolerance": 2e-06,
+        "standard_absolute_tolerance": 2e-06,
+        "historical_excess_comparison": "Independent operand validation, historical subtraction validation and propagated operand-difference error budget",
+        "bitwise_historical_reproducibility_claimed": false,
+        "numerical_tolerance_is_physical_uncertainty": false
+    }
+}
