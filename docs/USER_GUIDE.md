@@ -30,6 +30,9 @@ uso-callisto inspect observation.fit.gz
 Inspection reports the instrument configuration, data
 dimensions and reference dataset membership.
 
+Successful inspection does not guarantee that the input
+passes every calibration qualification test.
+
 ## 5. Calibrate a single observation
 
 ```bash
@@ -37,6 +40,14 @@ uso-callisto calibrate observation.fit.gz --output calibrated/
 ```
 
 The calibrated product is saved as a compressed NPZ file.
+
+For example:
+
+`INDIA-UDAIPUR_20240210_020000_02.fit.gz`
+
+generates:
+
+`INDIA-UDAIPUR_20240210_020000_02_relative_calibrated.npz`
 
 ## 6. Calibrate multiple observations
 
@@ -46,6 +57,15 @@ uso-callisto batch observations/ --output calibrated/
 
 The software processes compatible FITS files and generates
 a batch processing manifest.
+
+To include nested directories:
+
+```bash
+uso-callisto batch observations/ --output calibrated/ --recursive
+```
+
+A batch may contain both successful and failed observations.
+Inspect the manifest for individual processing outcomes.
 
 ## 7. Process observations outside the reference dataset
 
@@ -59,6 +79,12 @@ This option authorizes provisional processing of compatible
 observations outside the validated reference dataset.
 
 It does not establish independent scientific validity.
+
+Provisional batch processing is also supported:
+
+```bash
+uso-callisto batch observations/ --output calibrated/ --allow-provisional
+```
 
 ## 8. Replace an existing output
 
@@ -80,7 +106,8 @@ with np.load("calibrated_spectrum.npz", allow_pickle=False) as data:
     frequency = data["frequency_MHz"]
     time = data["time"]
     power = data["relative_linear_power"]
-    excess = data["fractional_excess"]
+    excess_power = data["excess_relative_power"]
+    fractional_excess = data["fractional_excess"]
     caution = data["combined_caution"]
 
     print(data.files)
@@ -100,7 +127,27 @@ They are not absolute solar flux measurements in SFU.
 Scientific caution flags must be considered when interpreting
 the calibrated dynamic spectra.
 
-## 11. Planned extensions
+Caution flags do not automatically exclude measurements.
+Quality profiles are reference-derived rather than independently
+estimated for every new observation.
+
+## 11. Visualization
+
+From the source repository, with optional plotting dependencies installed:
+
+```bash
+python examples/plot_calibrated_spectrum.py \
+    calibrated/INDIA-UDAIPUR_20240210_020000_02_relative_calibrated.npz \
+    --product fractional_excess \
+    --output figures/
+```
+
+The example generates PNG and SVG figures. Replace the input
+path with the actual calibrated product location.
+
+This example is not yet an integrated uso-callisto plot command.
+
+## 12. Planned extensions
 
 - Calibrated FITS export.
 - Command-line dynamic spectrum visualization.

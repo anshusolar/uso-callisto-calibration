@@ -12,6 +12,7 @@ The current development environment uses:
 - Python 3.12.2
 - NumPy 1.26.4
 - Astropy 6.1.3
+- Matplotlib 3.9.2 (optional plotting dependency)
 
 ## 2. Create an independent Python environment
 
@@ -38,13 +39,21 @@ cd ~/uso-callisto-calibration
 python -m pip install .
 ```
 
-## 4. Install from GitHub
-
-This option will become available after repository upload
-and appropriate access configuration.
+For optional plotting support:
 
 ```bash
-python -m pip install "git+https://github.com/anshusolar/uso-callisto-calibration.git"
+python -m pip install ".[plot]"
+```
+
+## 4. Install from GitHub
+
+Authorized access to the private repository is required.
+
+Install the validated release tag:
+
+```bash
+python -m pip install \
+    "uso-callisto-calibration[plot] @ git+https://github.com/anshusolar/uso-callisto-calibration.git@v0.1.0-rc1"
 ```
 
 ## 5. Verify installation
@@ -54,6 +63,16 @@ uso-callisto --version
 uso-callisto info
 python -m pip check
 ```
+
+For GitHub installations, inspect the recorded installation provenance:
+
+```bash
+python -c 'from importlib.metadata import distribution; print(distribution("uso-callisto-calibration").read_text("direct_url.json"))'
+```
+
+The validated rc1 commit is:
+
+`9b005b834b44921baf67aa4088a9d17291030867`
 
 ## 6. Inspect an observation
 
@@ -92,5 +111,11 @@ python -m pip uninstall uso-callisto-calibration
 
 The development environment is Ubuntu Linux.
 
-Independent installation testing and compatibility
-verification on other operating systems are pending.
+Independent local and tagged GitHub installation tests
+have passed in separate Conda environments on the same
+Ubuntu computer.
+
+Windows, macOS, other Linux distributions and independent
+computers have not been tested.
+
+The package currently requires Python 3.12.

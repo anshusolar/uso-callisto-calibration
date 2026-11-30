@@ -8,7 +8,9 @@ coordinate arrays, scientific quality flags and metadata.
 
 The output filename follows the convention:
 
-    <original_filename>_relative_calibrated.npz
+    <original_basename>_relative_calibrated.npz
+
+The original FITS filename extensions are removed.
 
 Each calibrated product contains 23 output fields.
 
@@ -93,6 +95,14 @@ frequency channels:
 The excluded_channel_indices field separately records
 the excluded native channels.
 
+The time array has shape (N_time,). Frequency-dependent
+arrays have shape (N_frequency,). The background estimator,
+nominal detector coefficient, reference digit and metadata
+are stored as scalar fields.
+
+Relative power quantities are dimensionless quantities on
+the adopted detector-reference scale, not physical power in watts.
+
 ## 6. Calibration equations
 
     P = 10^[kappa * (D - D_ref) / 10]
@@ -162,7 +172,8 @@ with np.load(filename, allow_pickle=False) as data:
     time = data["time"]
 
     power = data["relative_linear_power"]
-    excess = data["fractional_excess"]
+    excess_power = data["excess_relative_power"]
+    fractional_excess = data["fractional_excess"]
 
     caution = data["combined_caution"]
 

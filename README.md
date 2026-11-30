@@ -2,7 +2,9 @@
 
 **Version:** 0.1.0
 
-**Status:** Development release candidate
+**Status:** Private release candidate
+
+**Validated release tag:** `v0.1.0-rc1`
 
 A reproducible Python software package for the relative
 calibration of e-CALLISTO solar radio dynamic spectra from
@@ -32,12 +34,14 @@ development Jupyter Notebook.
 - Single-file and batch processing.
 - Calibration metadata and source-file provenance.
 - Compressed NumPy data products.
+- Standalone examples for PNG and SVG visualization.
 
 ## Requirements
 
 - Python 3.12
 - NumPy 1.26.4
 - Astropy 6.1.3
+- Matplotlib 3.9.2 (optional visualization dependency)
 
 ## Installation
 
@@ -49,12 +53,13 @@ python -m pip install .
 
 ### From GitHub
 
-The following installation method will become available
-after the repository has been uploaded and access configured:
+Authorized access to the private GitHub repository is required.
+
+Install the validated release tag with optional plotting support:
 
 ```bash
 python -m pip install \
-    "git+https://github.com/anshusolar/uso-callisto-calibration.git"
+    "uso-callisto-calibration[plot] @ git+https://github.com/anshusolar/uso-callisto-calibration.git@v0.1.0-rc1"
 ```
 
 ## Quick start
@@ -131,6 +136,27 @@ the qualified reference dataset.
 It does not establish absolute radiometric accuracy or
 archive-wide scientific applicability.
 
+## Software distribution validation
+
+| Software distribution test | Result |
+|---|---|
+| Automated unit tests | 7/7 passed |
+| Repository checksums for rc1 | 32/32 passed |
+| Checksum manifest completeness | 100 percent |
+| Installed protected scientific artifacts | 6/6 identical |
+| Tagged release batch calibration | 2/2 passed |
+| Exact non-metadata field comparisons | 44/44 passed |
+| Unexpected metadata differences | 0 |
+| Tagged installation provenance | Verified |
+
+The tagged installation was tested in an independent
+Python environment on the same Ubuntu computer.
+
+The numerical and metadata comparisons cover two
+selected reference observations, one per configuration.
+They do not constitute independent external scientific
+validation of the full archive.
+
 ## Scientific limitations
 
 - Absolute solar flux calibration in SFU is unavailable.
@@ -145,8 +171,14 @@ archive-wide scientific applicability.
 
 ## Documentation
 
-Detailed installation instructions, scientific methodology,
-data-product descriptions and usage examples are under development.
+- [Installation guide](docs/INSTALLATION.md)
+- [User guide](docs/USER_GUIDE.md)
+- [Scientific methodology](docs/SCIENTIFIC_METHOD.md)
+- [Calibrated data products](docs/DATA_PRODUCTS.md)
+- [Scientific validation](docs/VALIDATION.md)
+- [Scientific limitations](docs/LIMITATIONS.md)
+- [Data and software provenance](docs/PROVENANCE.md)
+- [Changelog](docs/CHANGELOG.md)
 
 ## Development
 

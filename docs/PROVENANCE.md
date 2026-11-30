@@ -114,9 +114,22 @@ Absolute radiometric calibration has not been established.
 
 ## 11. Distribution
 
-The intended software repository is:
+The private software repository is:
 
 https://github.com/anshusolar/uso-callisto-calibration
+
+Validated release tag: `v0.1.0-rc1`
+
+Validated Git commit:
+
+`9b005b834b44921baf67aa4088a9d17291030867`
+
+Installation provenance was verified using direct_url.json.
+All six protected scientific artifacts installed from this
+release were byte-identical to the local repository copies.
+
+The rc1 repository checksum manifest covered 32 files,
+excluding the checksum manifest itself.
 
 Public release, licensing and software DOI
 registration remain pending.

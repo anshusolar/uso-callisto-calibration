@@ -184,8 +184,12 @@ budget has not been established.
 
 The current package targets Python 3.12.
 
-Independent installation and cross-platform
-compatibility testing remain pending.
+Independent Python-environment installation tests have passed
+on the same Ubuntu Linux computer, including installation
+from the tagged GitHub release.
+
+Cross-platform and independent-computer compatibility
+testing remain pending.
 
 ## 15. Recommended scientific usage
 

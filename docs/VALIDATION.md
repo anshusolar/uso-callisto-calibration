@@ -190,7 +190,30 @@ These include regression results, scientific
 applicability limitations and environment information.
 
 Independent installation testing of the distributable
-software package remains pending.
+software package has been completed on Ubuntu Linux.
+
+| Software distribution test | Result |
+|---|---|
+| Automated unit tests | 7/7 passed |
+| Repository checksums for rc1 | 32/32 passed |
+| Checksum manifest completeness | 100 percent |
+| Installed protected scientific artifacts | 6/6 identical |
+| Tagged release batch calibration | 2/2 passed |
+| Exact non-metadata field comparisons | 44/44 passed |
+| Unexpected metadata differences | 0 |
+| Tagged installation provenance | Verified |
+
+The tagged installation was tested in an independent
+Python environment on the same Ubuntu computer.
+
+The numerical and metadata comparisons cover two
+selected reference observations, one per configuration.
+They do not constitute independent external scientific
+validation of the full archive.
+
+The two expected metadata differences per observation were
+original_FITS_path and processing_UTC. No other metadata
+differences were found.
 
 ## 13. Validation conclusion
 

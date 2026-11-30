@@ -92,6 +92,9 @@ retained frequency channel within each observation.
 
     B(f) = percentile[P(f,t), q]
 
+Percentiles are evaluated along the temporal axis using
+linear percentile interpolation.
+
 The adopted percentiles are:
 
 | Configuration | Background estimator |
@@ -147,6 +150,10 @@ The normalized power is
 
 The reference spectrum is configuration dependent.
 
+The distributed reference preserves the historical numerical
+representation derived from stored float32 relative-power products.
+It is not an independently measured calibration reference.
+
 It is an empirical normalization reference and must
 not be interpreted as a measured physical bandpass.
 
@@ -196,8 +203,19 @@ where:
 - E is the fractional excess.
 - A_eff is the effective collecting area in square metres.
 
-This expression requires appropriate polarization,
-receiver-response and reference-plane assumptions.
+This conditional expression assumes:
+
+- A single-polarization receiver observing unpolarized emission,
+  or an appropriately accounted-for polarization response.
+- Stable and linear receiver response.
+- Consistent reference-plane definitions for T_bg and A_eff.
+- Direction-dependent effective collecting area toward the Sun.
+- Consistent effective bandwidth for background and excess measurements.
+- An equivalent background temperature corresponding to the
+  empirical power baseline used to calculate E.
+
+The coefficient is a physical unit-conversion factor, not an
+instrument-specific calibration coefficient.
 
 One solar flux unit is
 

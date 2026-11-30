@@ -3,7 +3,15 @@
 All significant changes to the USO e-CALLISTO
 calibration software will be documented here.
 
-## Version 0.1.0 - Development release candidate
+## Unreleased documentation updates
+
+- Updated installation and usage instructions.
+- Recorded tagged GitHub installation validation.
+- Clarified scientific assumptions and data-product definitions.
+- Added documentation navigation links.
+- No changes to the protected scientific algorithms or configuration.
+
+## Version 0.1.0 - Private release candidate rc1
 
 ### Added
 
@@ -41,7 +49,7 @@ calibration software will be documented here.
 - Absolute solar flux calibration is unavailable.
 - Archive-wide scientific applicability is unverified.
 - Python compatibility is currently restricted to 3.12.
-- Independent installation testing remains pending.
+- Cross-platform and independent-computer testing remain pending.
 
 ### Planned extensions
 
@@ -49,12 +57,19 @@ calibration software will be documented here.
 - Command-line dynamic spectrum visualization.
 - Additional scientific validation datasets.
 - Expanded platform compatibility.
-- Versioned scientific software releases.
+- Further versioned scientific software releases.
 - Software DOI and publication citation.
 
 ### Release status
 
-Development release candidate.
+Private GitHub pre-release `v0.1.0-rc1`, created 2026-11-30.
+
+- Tagged installation provenance verified.
+- Repository checksums: 32/32 passed.
+- Installed scientific artifacts: 6/6 identical.
+- Tagged calibration: 2/2 observations processed.
+- Exact non-metadata field comparisons: 44/44 passed.
+- Unexpected metadata differences: zero.
 
 Public redistribution remains subject to author
 and institutional approval.
